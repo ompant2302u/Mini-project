@@ -1,2 +1,5 @@
-# Mini-project
-This is the repo created from the github cli
+#project folder
+
+This is the project folder.
+
+hello
